@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment files (contains secrets - NEVER commit these)
+.env
+.env.qa
+.env.stg
+.env.prod
+.env.local
+
+# Playwright output
+playwright-report/
+test-results/
+allure-results/
+allure-report/
+
+# Logs
+logs/
+*.log
+
+# Build artifacts
+dist/
+out/
+
+# Report JSON files
+report.json
+report_utf8.json
+ui_report.json
+out.txt
+
+# OS specific
+.DS_Store
+Thumbs.db
