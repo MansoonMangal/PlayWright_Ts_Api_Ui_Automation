@@ -355,23 +355,20 @@ npx playwright test --ui
 
 ### Playwright HTML Report
 
-After running tests, open the built-in HTML report:
+Artifacts are uploaded to GitHub Actions on every run. You can download the `playwright-report` from the **Actions** tab.
 
-```bash
-npm run report
-# or
-npx playwright show-report
-```
+### Allure Report (Live on GitHub)
 
-### Allure Report
+The Allure report is automatically generated and published to **GitHub Pages** on every run.
 
-Generate and serve the Allure report:
+- **URL**: `https://MansoonMangal.github.io/PlayWright_Ts_Api_Ui_Automation/`
 
+> **Note:** If the link doesn't work immediately after the first run, ensure **GitHub Pages** is enabled in your repository settings and set to deploy from the `gh-pages` branch.
+
+### Local Reporting
 ```bash
 # Serve live Allure report (auto-opens browser)
 npm run allure
-# or
-npx allure serve allure-results
 ```
 
 Generate a static Allure report:
